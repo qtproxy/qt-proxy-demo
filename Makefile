@@ -1,6 +1,14 @@
 SOURCES := $(shell find . -type f \( -name '*.py' -o -name '*.js' -o -name '*.go' -o -name '*.java' -o -name '*.php' -o -name '*.rb' -o -name '*.pl' -o -name '*.cs' -o -name '*.vb' -o -name '*.swift' -o -name '*.rs' -o -name '*.c' -o -name '*.cpp' -o -name '*.dpr' -o -name '*.txt' \))
 
-.PHONY: check-secrets
+.PHONY: check-secrets release
+
+RELEASE_NAME := qt-proxy-demo-$(shell date +%Y%m%d%H%M%S)
+RELEASE_FILES := browser crawlers lang LICENSE README.md
+
+release: check-secrets
+	@echo "正在打包发布文件..."
+	zip -r $(RELEASE_NAME).zip $(RELEASE_FILES)
+	@echo "打包完成: $(RELEASE_NAME).zip"
 
 # 检查是否泄露了订单号、token、隧道订单号、隧道密码
 # 安全的占位符值：order_id=xxx, user_token=xxx, proxy_user="隧道代理订单号", proxy_pass="密码"
