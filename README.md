@@ -75,8 +75,35 @@
 ### 私密代理 IP / 隧道代理错误码
 用于在使用代理进行网络请求时返回的状态码。
 
-| 错误码 | 说明 |
-| :--- | :--- |
-| `407` | **需要身份验证**：代理鉴权失败，请检查用户名密码或白名单配置 |
-| `429` | **超过并发限制**：请降低并发频率，或调整/升级隧道代理套餐 |
+| 错误码 | 说明                                         |
+| :--- |:-------------------------------------------|
+| `407` | **需要身份验证**：代理鉴权失败，请检查用户名密码或白名单配置           |
+| `429` | **超过并发限制**：请降低并发频率，或调整/升级隧道代理套餐            |
 | `500` | **内部服务器错误**：通常由请求超时或连接被拒绝引起，请务必做好代码层面的异常处理 |
+| `502` | Bad Gateway，连接目标失败                       |
+| `504` | Gateway Timeout，连接超时                       |
+
+
+## 注意事项
+
+### Java 环境配置
+
+Java 8 以上版本，请在运行的时候加上以下参数：`-Djdk.http.auth.tunneling.disabledSchemes=""`
+具体原因请参考[Unable to tunnel through proxy since Java 8 Update 111 (StackOverflow)](https://stackoverflow.com/questions/41806422/java-web-start-unable-to-tunnel-through-proxy-since-java-8-update-111)
+
+
+### Python requests 库
+
+使用 `requests` 第三方 HTTP 网络库的过程中，如果出现 **407 身份验证错误**，请使用 **2.27.1** 以上版本。官方已针对此问题进行了修复。
+参考链接：[GitHub PR #6028: Fix auth parsing for proxies](https://github.com/psf/requests/pull/6028)
+
+
+## 获取帮助
+
+如果您在接入过程中遇到任何问题，点击下面的按钮，联系我们。
+
+[联系在线客服](https://work.weixin.qq.com/kfid/kfc5663f9d24c9c1c55)
+
+## 开源协议
+
+本项目采用 [MIT License](LICENSE) 开源。
