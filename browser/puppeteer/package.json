@@ -1,0 +1,12 @@
+{
+  "name": "qt-proxy-puppeteer-demo",
+  "private": true,
+  "description": "Puppeteer 代理接入示例",
+  "scripts": {
+    "secret": "node secret_proxy.js",
+    "tunnel": "node tunnel_proxy.js"
+  },
+  "dependencies": {
+    "puppeteer": "^24.0.0"
+  }
+}

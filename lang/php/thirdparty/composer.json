@@ -1,0 +1,7 @@
+{
+    "name": "proxy-demo",
+    "description": "代理IP示例（GuzzleHttp 版本）",
+    "require": {
+        "guzzlehttp/guzzle": "^7.0"
+    }
+}
