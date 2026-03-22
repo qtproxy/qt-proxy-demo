@@ -10,25 +10,21 @@
 
 ## 编程语言示例
 
-| 语言 | 标准库示例 | 第三方库示例 | 第三方库 |
-|------|:---:|:---:|------|
-| [Python](lang/python/) | [有](lang/python/stdlib/) | [有](lang/python/thirdparty/) | requests |
-| [Java](lang/java/) | [有](lang/java/stdlib/) | [有](lang/java/thirdparty/) | OkHttp + Gson |
-| [Node.js](lang/nodejs/) | [有](lang/nodejs/stdlib/) | [有](lang/nodejs/thirdparty/) | axios |
-| [C#](lang/csharp/) | [有](lang/csharp/stdlib/) | [有](lang/csharp/thirdparty/) | RestSharp |
-| [PHP](lang/php/) | [有](lang/php/stdlib/) | [有](lang/php/thirdparty/) | GuzzleHttp |
-| [C++](lang/cpp/) | 无 | [有](lang/cpp/thirdparty/) | libcurl + nlohmann/json |
-| [C](lang/c/) | 无 | [有](lang/c/thirdparty/) | libcurl |
-| [Go](lang/golang/) | [有](lang/golang/stdlib/) | [有](lang/golang/thirdparty/) | go-resty/resty |
-| [Ruby](lang/ruby/) | [有](lang/ruby/stdlib/) | [有](lang/ruby/thirdparty/) | httparty |
-| [Swift](lang/swift/) | [有](lang/swift/stdlib/) | [有](lang/swift/thirdparty/) | Alamofire |
-| [Rust](lang/rust/) | 无 | [有](lang/rust/thirdparty/) | reqwest + tokio + serde |
-| [Perl](lang/perl/) | [有](lang/perl/stdlib/) | [有](lang/perl/thirdparty/) | LWP::UserAgent |
-| [Delphi](lang/delphi/) | [有](lang/delphi/stdlib/) | [有](lang/delphi/thirdparty/) | Indy (IdHTTP) |
-| [VB.NET](lang/vb/) | [有](lang/vb/stdlib/) | [有](lang/vb/thirdparty/) | RestSharp |
-| [易语言](lang/epl/) | [有](lang/epl/stdlib/) | 无 | - |
-
-> C、C++、Rust 标准库不提供 HTTP 客户端功能，因此仅提供第三方库示例。
+- **Python** — [标准库](lang/python/stdlib/) / [第三方库](lang/python/thirdparty/)（requests）
+- **Java** — [标准库](lang/java/stdlib/) / [第三方库](lang/java/thirdparty/)（OkHttp + Gson）
+- **Node.js** — [标准库](lang/nodejs/stdlib/) / [第三方库](lang/nodejs/thirdparty/)（axios）
+- **C#** — [标准库](lang/csharp/stdlib/) / [第三方库](lang/csharp/thirdparty/)（RestSharp）
+- **PHP** — [标准库](lang/php/stdlib/) / [第三方库](lang/php/thirdparty/)（GuzzleHttp）
+- **C++** — [第三方库](lang/cpp/thirdparty/)（libcurl + nlohmann/json）
+- **C** — [第三方库](lang/c/thirdparty/)（libcurl）
+- **Go** — [标准库](lang/golang/stdlib/) / [第三方库](lang/golang/thirdparty/)（go-resty/resty）
+- **Ruby** — [标准库](lang/ruby/stdlib/) / [第三方库](lang/ruby/thirdparty/)（httparty）
+- **Swift** — [标准库](lang/swift/stdlib/) / [第三方库](lang/swift/thirdparty/)（Alamofire）
+- **Rust** — [第三方库](lang/rust/thirdparty/)（reqwest + tokio + serde）
+- **Perl** — [标准库](lang/perl/stdlib/) / [第三方库](lang/perl/thirdparty/)（LWP::UserAgent）
+- **Delphi** — [标准库](lang/delphi/stdlib/) / [第三方库](lang/delphi/thirdparty/)（Indy）
+- **VB.NET** — [标准库](lang/vb/stdlib/) / [第三方库](lang/vb/thirdparty/)（RestSharp）
+- **易语言** — [标准库](lang/epl/stdlib/)
 
 ## 浏览器自动化
 
